@@ -6,7 +6,7 @@ model = joblib.load("model.pkl")
 scaler = joblib.load("scaler.pkl")
 expected_columns = joblib.load("expected_columns.pkl")
 
-st.title("Heart Stroke Prediction")
+st.title("Welcome to Cardio Radar")
 st.markdown("Provide the following details to check your heart stroke risk:")
 
 age = st.slider("Age", 18, 100, 40)
